@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BEYOND HABITAT</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: "#0B0B0B",
+            bronze: "#C8A27A",
+            soft: "#A1A1AA"
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Manrope:wght@300;600;800&display=swap" rel="stylesheet"/>
+
+  <!-- AOS Animation -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1,h2,h3 { font-family: 'Manrope', sans-serif; }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+
+</head>
+
+<body class="bg-dark text-white">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 w-full z-50 bg-black/60 backdrop-blur border-b border-white/5">
+  <div class="flex justify-between items-center px-8 py-5 max-w-7xl mx-auto">
+    
+    <h1 class="tracking-[0.3em] text-sm font-semibold">BEYOND HABITAT</h1>
+
+    <div class="hidden md:flex gap-10 text-xs tracking-widest">
+      <a href="#about" class="text-gray-400 hover:text-white">ABOUT</a>
+      <a href="#projects" class="text-white border-b border-white">PROJECTS</a>
+      <a href="#services" class="text-gray-400 hover:text-white">SERVICES</a>
+      <a href="#contact" class="text-gray-400 hover:text-white">CONTACT</a>
+    </div>
+
+    <a href="#contact" class="bg-bronze text-black px-5 py-2 rounded-full text-xs font-semibold">
+      INQUIRE
+    </a>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="h-screen flex items-center justify-center relative">
+  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" 
+       class="absolute w-full h-full object-cover" />
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative text-center max-w-3xl px-6" data-aos="fade-up">
+    <p class="tracking-[0.4em] text-xs text-gray-400 mb-6">ELEVATING ARCHITECTURE</p>
+
+    <h1 class="text-5xl md:text-7xl font-light leading-tight mb-6">
+      Extraordinary living <br />
+      <span class="text-bronze">begins here.</span>
+    </h1>
+
+    <p class="text-gray-400 mb-8">
+      Timeless architecture and luxury spaces designed for modern living.
+    </p>
+
+    <div class="flex gap-4 justify-center">
+      <a href="#projects" class="bg-bronze text-black px-6 py-3 rounded-full font-semibold">
+        View Projects
+      </a>
+      <a href="#contact" class="border border-white/20 px-6 py-3 rounded-full hover:bg-white/10">
+        Contact
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-32 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+  <div data-aos="fade-right">
+    <div class="w-16 h-[1px] bg-bronze mb-6"></div>
+
+    <h2 class="text-4xl font-light mb-6">
+      Where your vision finds its home.
+    </h2>
+
+    <p class="text-gray-400 leading-relaxed">
+      We design spaces that blend form and function—crafted with precision,
+      guided by vision, and built to last generations.
+    </p>
+
+    <div class="mt-8">
+      <p class="font-semibold">Hardik S. Patel</p>
+      <p class="text-gray-500 text-sm">Architect & Founder</p>
+    </div>
+  </div>
+
+  <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e" 
+       class="rounded-xl shadow-2xl" data-aos="fade-left"/>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-32 max-w-6xl mx-auto px-6">
+
+  <h2 class="text-4xl mb-16" data-aos="fade-up">Case Studies</h2>
+
+  <div class="space-y-24">
+
+    <div class="grid md:grid-cols-2 gap-10 items-center group" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+           class="rounded-xl transition group-hover:scale-105"/>
+
+      <div>
+        <p class="text-xs text-gray-400 mb-2">RESIDENTIAL • 2023</p>
+        <h3 class="text-2xl mb-4">Skyline Residence</h3>
+        <p class="text-gray-400 mb-6">
+          Designed to capture urban energy while maintaining tranquility.
+        </p>
+        <button class="text-bronze">View Case Study →</button>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10 items-center group" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511"
+           class="rounded-xl transition group-hover:scale-105"/>
+
+      <div>
+        <p class="text-xs text-gray-400 mb-2">VILLA • 2022</p>
+        <h3 class="text-2xl mb-4">Horizon Villa</h3>
+        <p class="text-gray-400 mb-6">
+          Seamless blend of indoor luxury and outdoor nature.
+        </p>
+        <button class="text-bronze">View Case Study →</button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-32 bg-[#111]">
+
+  <div class="max-w-6xl mx-auto px-6 text-center">
+
+    <h2 class="text-4xl mb-16" data-aos="fade-up">Our Services</h2>
+
+    <div class="grid md:grid-cols-3 gap-8" data-aos="fade-up">
+
+      <div class="p-8 border border-white/5 hover:border-bronze transition">
+        <h3 class="text-xl mb-4">Architecture</h3>
+        <p class="text-gray-400">Concept to execution design solutions.</p>
+      </div>
+
+      <div class="p-8 border border-white/5 hover:border-bronze transition">
+        <h3 class="text-xl mb-4">Interior Design</h3>
+        <p class="text-gray-400">Luxury interiors with functional design.</p>
+      </div>
+
+      <div class="p-8 border border-white/5 hover:border-bronze transition">
+        <h3 class="text-xl mb-4">3D Visualization</h3>
+        <p class="text-gray-400">Photorealistic renders and walkthroughs.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-32 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+
+  <div data-aos="fade-right">
+    <h2 class="text-4xl mb-6">Let’s build something extraordinary.</h2>
+
+    <p class="text-gray-400 mb-4">beyondhabitat@studio.com</p>
+    <p class="text-gray-400 mb-4">+91 9998719997</p>
+    <p class="text-gray-400">Ahmedabad, Gujarat</p>
+
+    <a href="https://wa.me/919998719997" 
+       class="inline-block mt-6 bg-green-500 px-6 py-3 rounded-full">
+       WhatsApp Us
+    </a>
+  </div>
+
+  <form class="space-y-6" data-aos="fade-left">
+    <input class="w-full bg-[#111] p-4" placeholder="Name"/>
+    <input class="w-full bg-[#111] p-4" placeholder="Email"/>
+    <textarea class="w-full bg-[#111] p-4" placeholder="Message"></textarea>
+
+    <button class="w-full bg-bronze text-black py-4 rounded-full">
+      SEND INQUIRY
+    </button>
+  </form>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="py-16 text-center text-gray-500 text-sm border-t border-white/5">
+  © 2026 BEYOND HABITAT
+</footer>
+
+<!-- INIT AOS -->
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+    easing: "ease-out-cubic"
+  });
+</script>
+
+</body>
+</html>
